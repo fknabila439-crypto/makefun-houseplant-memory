@@ -126,3 +126,67 @@ Reason: "do not worry" is the polite mask; "eleven days" and soil that "has lear
 
 Reason: survival framed as an achievement the owner did nothing for, with the squeaking dry soil as the one concrete, almost audible detail.
 
+
+## v4 — after Round 1 (2608 of 2737, score 323303)
+
+The v3 windowsill-envy line ("I am so happy for the plant on the windowsill - she gets watered every Sunday, and I get to watch.") ranked near the bottom: envy of another plant is spent, and the board around us showed only generic titles, so there was no rival text to learn from. The one visible neighbour below us was a long multi-clause story line, which also ranked poorly. v4 leans on the premise itself — the plant's LONG MEMORY: one specific remembered neglect incident with a concrete detail (a date, a duration, an exact thing the human did), perfect courtesy on the surface, sting in the final words. Ten candidates, each a different mechanism, compared pairwise against the judge's criteria (courtesy/backhanded concern over open complaint; one concrete piece of plant life; single line, no explanation; weary plant voice).
+
+### WINNER — the one ice cube (98 chars)
+
+> Thank you for the one ice cube in March; I have thought of it fondly through all nine weeks since.
+
+Reason: backhanded gratitude is the thickest courtesy in the set, and the single ice cube is an off-menu concrete detail — drooping leaves and dry soil are the brief's own examples, so the field is crowded with them, while one ice cube is the universally recognised stingy substitute for watering. The long memory is carried twice (March, nine weeks) and the sting lands on the final words: the plant has been treasuring one ice cube for nine weeks. Nothing is explained.
+
+### Counted leaves (112 chars) — runner-up
+
+> Please do not trouble yourself - the leaf I dropped on Tuesday was only the third one this month, and I counted.
+
+Reason: "and I counted" is the coldest ending in the set and the dropped leaf is concrete, but dropped/drooping leaves are the most crowded detail in the field; it loses to the ice cube on freshness of image.
+
+### Forgiveness ledger (125 chars) — runner-up
+
+> Of course I forgive you - I forgave you in February too, and in March, and I have the bare stems to prove how well it worked.
+
+Reason: the month-by-month forgiveness ledger is pure long memory and bare stems are concrete, but the mechanism needs the whole line to land where the winner lands in one image.
+
+### The watering of the 14th (115 chars)
+
+> It is quite all right; I still remember the watering of the 14th, and one good memory can carry a plant a long way.
+
+Reason: poignant date memory, but no concrete piece of plant life, so it is weaker on the brief's third criterion.
+
+### Practising the droop (134 chars)
+
+> Do not worry about the drooping; I have been practising it since your holiday, and by now it is the most reliable thing in this house.
+
+Reason: holiday neglect and a good final sting, but drooping is the brief's example detail and the ending is more joke than guilt.
+
+### Brown leaf in your honour (112 chars)
+
+> How kind of you to check on me - the last time was the 9th, and I have kept my newest leaf brown in your honour.
+
+Reason: date plus brown leaf is solid, but the setup spends half the line before the memory arrives.
+
+### Roots in June (114 chars)
+
+> Take your time, truly; my roots reached the bottom of the pot in June, still looking for what you promised in May.
+
+Reason: two months and concrete roots, but the promise is abstract next to the ice cube.
+
+### Condensation (133 chars)
+
+> No apology needed - since April I have learned to drink the condensation off your window, and it almost tastes like being remembered.
+
+Reason: a fresh survival detail, but it reads poetic and explains its own feeling at the end.
+
+### The calendar (119 chars)
+
+> Whenever you are ready, no hurry - I marked the last watering on the calendar you never look at, three weeks ago today.
+
+Reason: good duration sting, but the calendar is the human's object, not plant life.
+
+### Dry since the third (130 chars)
+
+> No rush at all - my soil has been dry since the third, and I keep the date the way you keep everything except a watering schedule.
+
+Reason: dry soil is the brief's example detail and the ending explains the joke.
